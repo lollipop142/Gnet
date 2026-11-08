@@ -688,7 +688,8 @@ header.scrolled .dtg-menu-toggle span{
 <header>
 
 <a class="logo" href="#home" aria-label="Go to homepage">
-    <img src="digitech-logo.png" alt="GNET Logo">
+    <img class="logo-light" src="gnet-logo-white.svg" alt="GNET">
+    <img class="logo-dark" src="gnet-logo.svg" alt="" aria-hidden="true">
 </a>
 
 
@@ -2731,6 +2732,13 @@ updates, and digital solutions after launch.
 
 
 
+<style>
+/* GNET logo: white on the blue hero header, navy once scrolled */
+.logo img{filter:none !important;}
+.logo .logo-dark{display:none;}
+header.scrolled .logo .logo-light{display:none;}
+header.scrolled .logo .logo-dark{display:block;}
+</style>
 </body>
 </html>
 
